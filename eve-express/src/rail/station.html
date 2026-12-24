@@ -1,0 +1,30 @@
+<!doctype html><html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="树顶亮起一颗星，列车沿雪线驶向湖边。写一段梦迹，送给赶路中的自己。">
+<meta name="theme-color" content="#101630"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline' blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,"><title>@title@ · 弧光湖</title><style>@style@</style>
+</head><body>
+<img id="alps" hidden alt="" src="data:image/webp;base64,@sky@">
+<canvas id="world" aria-label="雪山车站的树与列车。拖动画面环顾，滚轮或双指缩放。点树发车，点火车乘坐。"></canvas><div class="shade"></div>
+<header><div id="date"><b data-i="snow"></b>12<span>✦</span>24</div><div id="tools"><button id="weather" aria-label="切换雪量" title="切换雪量"><b data-i="weather"></b></button><button id="clean" title="隐藏界面" aria-label="隐藏界面"><b data-i="frame"></b></button><button id="help" aria-label="乘车指南" title="乘车指南"><b data-i="info"></b></button></div></header>
+<section id="headline"><h1>@title@</h1><div id="sub">A QUIET WINTER RIDE</div><p id="examNote">复习辛苦了。今晚先停靠一会儿。</p></section><div id="blessing" aria-live="polite"></div><button id="star" aria-label="点亮树顶"></button>
+<nav id="dock" aria-label="车站"><button id="style"><b data-i="fir"></b><span>换灯色</span></button><button id="explore"><b data-i="steps"></b><span>漫游</span></button><button id="depart"><b data-i="spark"></b><span>点亮发车</span></button><button id="ride"><b data-i="train"></b><span>乘车</span></button><button id="ticket"><b data-i="ticket"></b><span>写车票</span></button></nav>
+<div id="modeBar" hidden><button id="home"><b data-i="left"></b>回到树下</button><button id="alternate"></button></div>
+<div id="roam" hidden><div id="stick" aria-label="拖动行走"><i></i></div><div id="directions"></div><button id="goto"></button></div><button id="restore" hidden aria-label="显示界面"><b data-i="frame"></b></button><div id="message" role="status"></div>
+<dialog id="panel" aria-labelledby="heading"><button id="close" aria-label="关闭"><b data-i="close"></b></button><div id="inside"></div></dialog>
+<div id="loading"><div>✦</div>雪山列车即将进站</div>
+<!-- Three.js MIT © 2010–2025 three.js authors. See vendor/three/LICENSE -->
+<script>(async()=>{'use strict';
+const gift=@gift@,$=s=>document.querySelector(s);
+const moduleUrl=src=>URL.createObjectURL(new Blob([src],{type:'text/javascript'}));
+const core=moduleUrl(@core@),mod=moduleUrl((@three@).replaceAll('./three.core.js',core));
+const T=await import(mod);URL.revokeObjectURL(core);URL.revokeObjectURL(mod);
+await $('#alps').decode();
+@code@
+})().catch(error=>{
+ if(typeof globalThis.fallback==='function') globalThis.fallback(error);
+ else { console.error(error); const loading=document.querySelector('#loading'); if(loading) loading.textContent='雪景没能加载。请改用系统浏览器打开。'; }
+});</script>
+</body></html>
