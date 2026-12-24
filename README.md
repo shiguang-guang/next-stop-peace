@@ -22,6 +22,9 @@ node tests/swipe.mjs
 
 这是独立的公开基础体验版。三份私人定制作品及其姓名、信件和专属交互没有放入本仓库。梦迹和车票内容只在使用者自己的浏览器中生成，本项目不提供账号、上传、统计或支付服务。
 
+## 一起改进
+
+如果你对这个小作品有想法，欢迎在 GitHub 提交 Issue 分享建议，或提交 Pull Request 一起改进。我们想从这次分享开始，慢慢聚起一群因兴趣相遇、愿意一起动手的朋友，让作品在彼此的想法里继续生长。提交 Issue 或 Pull Request 需要 GitHub 账号。
 ## 许可
 
 本仓库中的项目原创代码与页面内容按 MIT License 发布，详见 [`LICENSE`](LICENSE)。第三方依赖的许可见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) 和 `eve-express/vendor/three/LICENSE`。
